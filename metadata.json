@@ -1,0 +1,6 @@
+{
+  "name": "Kalvium Event Hub",
+  "description": "A modern, responsive platform for students to share and discover internships, hackathons, bootcamps, and more.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
